@@ -1,5 +1,3 @@
-// @title Smarra · GoGo Penguin @url https://www.youtube.com/watch?v=L99BQ3Nvsz4
-// Incomplete and crude arrangement made for https://github.com/bntre/threejs-osc-dance
 
 setcpm(72.3/4)
 
